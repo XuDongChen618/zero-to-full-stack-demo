@@ -1,19 +1,16 @@
 {
-  "name": "zero-to-full-stack-demo",
-  "version": "1.0.0",
+  "name": "zero-to-tech-4-5",
+  "version": "0.1.0",
+  "private": true,
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
-    "preview": "vite preview",
-    "hello": "git --version"
-  },
-  "devDependencies": {
-    "@vitejs/plugin-react": "^6.3.1",
-    "vite": "^8.4.2"
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
   },
   "dependencies": {
-    "animejs": "^5.0.0",
-    "react": "^19.3.1",
-    "react-dom": "^19.3.1"
+    "animejs": "^4.4.1",
+    "next": "^15.0.0",
+    "react": "^19.2.6",
+    "react-dom": "^19.2.6"
   }
 }
