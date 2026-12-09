@@ -15,7 +15,7 @@ import os
 from dotenv import load_dotenv
 load_dotenv() #读取该目录下的.env文件
 
-ALLOWED_ORIGINS = os.getenv({"ALLOWED_ORIGINS"}.split(","))
+ALLOWED_ORIGINS = os.getenv("ALLOWED_ORIGINS").split(",")
 
 
 def get_session_id(request: Request, response: Response) -> str:
