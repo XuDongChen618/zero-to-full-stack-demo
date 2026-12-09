@@ -8,9 +8,12 @@
     "hello": "git --version"
   },
   "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.1",
     "vite": "^8.4.2"
   },
   "dependencies": {
-    "animejs": "^5.0.0"
+    "animejs": "^5.0.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
   }
 }
